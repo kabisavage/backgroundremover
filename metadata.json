@@ -1,0 +1,7 @@
+{
+  "name": "ClearCut AI - Background Remover",
+  "description": "A professional-grade background removal and replacement tool powered by Gemini 2.5 Flash Image. Upload images, remove backgrounds, and generate stunning new environments instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
